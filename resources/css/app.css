@@ -1,0 +1,21 @@
+@import 'bootstrap/scss/bootstrap';
+
+/* Custom styles untuk SMS RA AL-HIDA */
+.navbar-brand {
+    font-weight: bold;
+    color: #2c5aa0 !important;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.main-content {
+    padding: 20px;
+}
+
+.card-header {
+    background-color: #2c5aa0;
+    color: white;
+}
